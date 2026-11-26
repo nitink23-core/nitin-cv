@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nitin Kumar – Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">Nitin<span>.</span></a>
+<div class="links" id="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<button class="icon" id="theme" aria-label="Toggle theme">◐</button>
+</div>
+<button class="icon" id="menu" aria-label="Open menu">☰</button>
+</nav></div></header>
+
+<main class="wrap">
+<section id="home" class="hero">
+<div><span class="tag">B.Tech CSE · Starting 2026</span>
+<h1>Hi, I’m <span>Nitin Kumar</span></h1>
+<p style="color:var(--muted);font-size:18px">Aspiring computer science engineer from Prayagraj. I like maths, problem solving and learning how technology works, and I’m starting to build small web projects with HTML, CSS and JavaScript.</p>
+<p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#projects">View projects</a><a class="btn alt" href="#contact">Get in touch</a></p></div>
+<img class="avatar" src="images/nitin.jpg" alt="Portrait of Nitin Kumar" width="280" height="280">
+</section>
+
+<section id="about"><h2>About me</h2><p class="sub">A short introduction and my academic details.</p>
+<div class="grid g2">
+<div class="card"><p style="margin:0;color:var(--text)">I’m Nitin, from Prayagraj (Allahabad), Uttar Pradesh. I studied Physics, Chemistry and Maths at St. Joseph’s College, and Maths is my strongest subject. I’m about to begin a B.Tech in Computer Science and Engineering, with the goal of becoming a software engineer.</p></div>
+<div class="card"><dl>
+<dt>Name</dt><dd>Nitin Kumar</dd><dt>Location</dt><dd>Prayagraj, India</dd><dt>Course</dt><dd>B.Tech, Computer Science</dd><dt>School</dt><dd>St. Joseph’s College</dd><dt>Goal</dt><dd>Software Engineer</dd><dt>Email</dt><dd><a href="mailto:2630btech2106@kiet.edu" style="color:var(--accent)">2630btech2106@kiet.edu</a></dd></dl></div>
+</div></section>
+
+<section id="education"><h2>Education</h2><p class="sub">My academic qualifications.</p>
+<div class="timeline">
+<div class="card"><span class="meta">Starting 2026</span><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Upcoming undergraduate programme.</p></div>
+<div class="card"><span class="meta">2025</span><h3>Class XII · ISC, Science (PCM)</h3><p>St. Joseph’s College · 84.60%</p></div>
+<div class="card"><span class="meta">2023</span><h3>Class X · ICSE</h3><p>St. Joseph’s College · 93.17%</p></div>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><p class="sub">Technical proficiency and soft skills.</p>
+<div class="grid g2">
+<div class="card" id="tech"></div>
+<div class="card"><h3>Non-technical</h3><p style="margin-bottom:14px">What I bring to a team.</p>
+<div class="chips"><span>Analytical thinking</span><span>Problem solving</span><span>Time management</span><span>Teamwork</span><span>Adaptability</span><span>Eager to learn</span></div>
+<h3 style="margin-top:24px">Learning next</h3><div class="chips" style="margin-top:10px"><span>Programming fundamentals</span><span>Data structures</span><span>Web development</span></div></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><p class="sub">Selected work. Filter by category.</p>
+<div class="filters" id="filters"></div>
+<div class="grid g3" id="plist"></div></section>
+
+<section id="contact"><h2>Contact</h2><p class="sub">Email me at 2630btech2106@kiet.edu or use the form below (validated in your browser).</p>
+<div class="card" style="max-width:600px">
+<form id="cf" novalidate>
+<div><label for="n">Name</label><input id="n" autocomplete="name"><span class="err"></span></div>
+<div><label for="e">Email</label><input id="e" type="email" autocomplete="email"><span class="err"></span></div>
+<div><label for="m">Message</label><textarea id="m" rows="5"></textarea><span class="err"></span></div>
+<button class="btn" type="submit">Send message</button>
+<div class="ok" id="ok" role="status">Thanks! Your message is ready to send (demo only, no backend).</div>
+</form></div></section>
+</main>
+<footer>© <span id="yr"></span> Nitin Kumar · Built with HTML, CSS &amp; JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
